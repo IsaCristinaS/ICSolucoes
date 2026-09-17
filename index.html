@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IC Soluções Tecnológicas</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-badge"><i class="bi bi-code-slash"></i></span>
+        <span>IC Soluções</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav">
+        <ul>
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#servicos" class="nav-link">Serviços</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contato" class="btn btn-primary header-cta">Solicitar Orçamento</a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== TELA 1: HERO ===================== -->
+    <section id="hero" class="section hero-section">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1>Transformamos ideias em soluções tecnológicas de alto impacto</h1>
+          <p class="hero-text">
+            Desenvolvemos software sob medida, integrando dados, segurança e cloud
+            para acelerar o crescimento do seu negócio.
+          </p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-outline-light">Ver Projetos</a>
+          </div>
+          <div class="hero-links">
+            <a href="#" class="hero-link">
+              <i class="bi bi-file-earmark-arrow-down"></i>
+              Baixar Apresentação (PDF)
+            </a>
+            <a href="https://github.com/IsaCristinaS" class="hero-link">
+              <i class="bi bi-github"></i>
+              Acessar repositórios GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/image_home.svg" alt="Rede de circuitos representando tecnologia">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TELA 2: SERVIÇOS ===================== -->
+    <section id="servicos" class="section services-section">
+      <div class="container">
+        <h2 class="section-title">Nossos Serviços</h2>
+        <p class="section-subtitle">
+          Oferecemos soluções completas em tecnologia para impulsionar o seu negócio
+          com inovação e eficiência.
+        </p>
+
+        <div class="services-grid">
+
+          <article class="service-card">
+            <div class="service-icon"><i class="bi bi-code-slash"></i></div>
+            <h3>Desenvolvimento de Software</h3>
+            <p class="service-desc">Aplicações web e mobile sob medida para o seu negócio.</p>
+            <ul class="service-list">
+              <li><i class="bi bi-check-lg"></i> Sites institucionais e corporativos</li>
+              <li><i class="bi bi-check-lg"></i> APIs e integrações</li>
+              <li><i class="bi bi-check-lg"></i> Manutenção e evolução contínua</li>
+            </ul>
+            <!-- <a href="#" class="btn btn-primary btn-full">Saiba Mais</a> -->
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon"><i class="bi bi-bar-chart-line"></i></div>
+            <h3>Engenharia de Dados</h3>
+            <p class="service-desc">Transformamos dados brutos em decisões estratégicas.</p>
+            <ul class="service-list">
+              <li><i class="bi bi-check-lg"></i> Pipelines de dados escaláveis</li>
+              <li><i class="bi bi-check-lg"></i> Dashboards e Business Intelligence</li>
+              <li><i class="bi bi-check-lg"></i> Análise preditiva e machine learning</li>
+            </ul>
+            <!-- <a href="#" class="btn btn-primary btn-full">Saiba Mais</a> -->
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon"><i class="bi bi-shield-lock"></i></div>
+            <h3>Segurança da Informação</h3>
+            <p class="service-desc">Protegemos seus sistemas com as melhores práticas do mercado.</p>
+            <ul class="service-list">
+              <li><i class="bi bi-check-lg"></i> Testes de vulnerabilidade</li>
+              <li><i class="bi bi-check-lg"></i> Auditoria e compliance (LGPD/ISO 27001)</li>
+              <li><i class="bi bi-check-lg"></i> Monitoramento contínuo de ameaças</li>
+            </ul>
+            <!-- <a href="#" class="btn btn-primary btn-full">Saiba Mais</a> -->
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon"><i class="bi bi-cloud-arrow-up"></i></div>
+            <h3>Cloud & Infraestrutura</h3>
+            <p class="service-desc">Escalabilidade e performance para suas aplicações.</p>
+            <ul class="service-list">
+              <li><i class="bi bi-check-lg"></i> Migração para nuvem (AWS, Azure, GCP)</li>
+              <li><i class="bi bi-check-lg"></i> Infraestrutura como código</li>
+              <li><i class="bi bi-check-lg"></i> DevOps e automação</li>
+            </ul>
+            <!-- <a href="#" class="btn btn-primary btn-full">Saiba Mais</a> -->
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon"><i class="bi bi-phone"></i></div>
+            <h3>Aplicativos Mobile</h3>
+            <p class="service-desc">Experiências mobile nativas e híbridas de alta qualidade.</p>
+            <ul class="service-list">
+              <li><i class="bi bi-check-lg"></i> Apps nativos iOS e Android</li>
+              <li><i class="bi bi-check-lg"></i> Aplicações híbridas multiplataforma</li>
+              <li><i class="bi bi-check-lg"></i> Publicação nas lojas oficiais</li>
+            </ul>
+            <!-- <a href="#" class="btn btn-primary btn-full">Saiba Mais</a> -->
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon"><i class="bi bi-graph-up-arrow"></i></div>
+            <h3>Consultoria em TI</h3>
+            <p class="service-desc">Direcionamento estratégico para sua jornada digital.</p>
+            <ul class="service-list">
+              <li><i class="bi bi-check-lg"></i> Diagnóstico tecnológico</li>
+              <li><i class="bi bi-check-lg"></i> Planejamento estratégico</li>
+              <li><i class="bi bi-check-lg"></i> Otimização de processos</li>
+            </ul>
+            <!-- <a href="#" class="btn btn-primary btn-full">Saiba Mais</a> -->
+          </article>
+
+        </div>
+
+        <div class="cta-banner">
+          <h3>Precisa de uma Solução Personalizada?</h3>
+          <p>Estamos prontos para entender suas necessidades e desenvolver a solução ideal para o seu negócio.</p>
+          <a href="#contato" class="btn btn-primary">Fale Conosco</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TELA 3: PORTFÓLIO ===================== -->
+    <section id="portfolio" class="section portfolio-section">
+      <div class="container">
+        <h2 class="section-title">Portfólio de Projetos</h2>
+        <p class="section-subtitle">
+          Conheça alguns dos projetos que desenvolvemos com excelência e inovação para nossos clientes.
+        </p>
+
+        <div class="portfolio-grid">
+
+          <article class="portfolio-card">
+            <div class="portfolio-image">
+              <img src="assets/loja_retornar.png" alt="Checkout Retornar">
+            </div>
+            <div class="portfolio-body">
+              <h3>Checkout Retornar</h3>
+              <p>Plataforma de compras com carrinho, pagamentos e painel administrativo.</p>
+              <a href="https://retornar.com.br/" class="btn btn-dark btn-full">Ver Detalhes</a>
+            </div>
+          </article>
+
+          <article class="portfolio-card">
+            <div class="portfolio-image">
+              <img src="assets/bdb02568-e6c3-42e3-8a0c-a30a155503df.png" alt="Sistema Empresarial para Configuração">
+            </div>
+            <div class="portfolio-body">
+              <h3>Backoffice Corporativo & dCMS</h3>
+              <p>Plataforma central para gestão de e-commerce e sites: controle completo de regras de backend, campanhas promocionais, assets visuais e parâmetros operacionais com atualização instantânea.</p>
+           
+            </div>
+          </article>
+
+          <article class="portfolio-card">
+            <div class="portfolio-image">
+              <img src="assets/app_retornar.webp" alt="App de Saúde e Bem-estar">
+            </div>
+            <div class="portfolio-body">
+              <h3>App Retornar</h3>
+              <p>Aplicativo mobile para monitoramento de atividades físicas, nutrição e bem-estar.</p>
+              <a href="https://play.google.com/store/apps/details?id=com.retornar.app&pcampaignid=web_share" class="btn btn-dark btn-full">Ver Detalhes</a>
+            </div>
+          </article>
+
+          <article class="portfolio-card">
+            <div class="portfolio-image">
+              <img src="assets/app_arquetipos.webp" alt="App de Saúde e Bem-estar">
+            </div>
+            <div class="portfolio-body">
+              <h3>App Arquétipos</h3>
+ <p>Aplicativo mobile para acompanhamento do ciclo menstrual, diário de bem-estar e correlação inteligente com arquétipos das deusas e fases da lua.</p>
+              <a href="#" class="btn btn-dark btn-full">Em Breve</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TELA 4: CONTATO ===================== -->
+    <section id="contato" class="section contact-section">
+      <div class="container">
+        <h2 class="section-title">Entre em Contato</h2>
+        <p class="section-subtitle">
+          Estamos prontos para transformar suas ideias em realidade. Preencha o formulário
+          abaixo ou entre em contato através dos nossos canais.
+        </p>
+
+        <div class="contact-grid">
+
+          <div class="contact-info">
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon"><i class="bi bi-telephone"></i></span>
+                <div>
+                  <strong>Telefone</strong>
+                  <p>(43) 99859-5671</p>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon"><i class="bi bi-envelope"></i></span>
+                <div>
+                  <strong>E-mail</strong>
+                  <p>contato@icsolucoes.com.br</p>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon"><i class="bi bi-clock"></i></span>
+                <div>
+                  <strong>Horário de Atendimento</strong>
+                  <p>Segunda a Sexta, 09h às 18h</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/isabella-cristina-da-silva/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="https://github.com/IsaCristinaS" aria-label="GitHub"><i class="bi bi-github"></i></a>
+              <a href="#" aria-label="Twitter/X"><i class="bi bi-twitter-x"></i></a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="post">
+            <!-- Substitua pela sua Access Key gerada em https://web3forms.com -->
+            <input type="hidden" name="access_key" value="__WEB3FORMS_ACCESS_KEY__">
+            <input type="hidden" name="subject" value="Novo contato via site IC Soluções">
+            <input type="text" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+            <div class="form-group">
+              <label for="nome">Nome Completo</label>
+              <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(11) 98765-4321">
+            </div>
+
+            <div class="form-group">
+              <label for="empresa">Empresa</label>
+              <input type="text" id="empresa" name="empresa" placeholder="Nome da sua empresa">
+            </div>
+
+            <div class="form-group">
+              <label for="assunto">Assunto</label>
+              <select id="assunto" name="assunto">
+                <option value="">Selecione um assunto</option>
+                <option value="orcamento">Solicitar Orçamento</option>
+                <option value="suporte">Suporte Técnico</option>
+                <option value="parceria">Parceria</option>
+                <option value="outro">Outro</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="5" placeholder="Descreva seu projeto ou necessidade..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Enviar Mensagem</button>
+
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-badge"><i class="bi bi-code-slash"></i></span>
+        <div>
+          <span class="footer-brand-name">IC Soluções</span>
+          <p class="footer-tagline">Transformando ideias em soluções tecnológicas inovadoras.</p>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <nav class="footer-sitemap">
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <p><i class="bi bi-telephone"></i> (43) 99859-5671</p>
+        <p><i class="bi bi-envelope"></i> contato@icsolucoes.com.br</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Social</h4>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/isabella-cristina-da-silva/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/IsaCristinaS" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="#" aria-label="Twitter/X"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <p class="footer-copy">&copy; 2026 IC Soluções Tecnológicas. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
