@@ -289,6 +289,60 @@ h1, h2, h3, h4 {
   width: 100%;
 }
 
+/* ---------- Sobre Nós ---------- */
+.about-section {
+  background: var(--color-primary-light);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  font-size: 1.05rem;
+}
+
+.about-text strong {
+  color: var(--color-dark);
+}
+
+.about-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about-highlights li {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.about-highlights .service-icon {
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+
+.about-highlights strong {
+  color: var(--color-dark);
+  display: block;
+}
+
+.about-highlights p {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+}
+
 /* ---------- Serviços (Tela 2) ---------- */
 .services-grid {
   display: grid;
@@ -651,7 +705,8 @@ h1, h2, h3, h4 {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .contact-grid {
+  .contact-grid,
+  .about-grid {
     grid-template-columns: 1fr;
   }
 
